@@ -39,7 +39,7 @@ those are for the 6.18 kernel setup, not this 7.3 QPR2 build.
   ```bash
   mkdir -p ~/evox && cd ~/evox
   repo init -u https://github.com/Evolution-X/manifest -b cnb-q2 --git-lfs
-  repo sync -c --force-sync --no-clone-bundle --no-tags -j8 --retry-fetches=20
+  repo sync -c --force-sync --no-clone-bundle --no-tags -j32 --retry-fetches=20
   ```
 - Your signing keys extracted on the server at `~/keys/redwood`
   (from `redwood-keys.tar.gz`, 145 files, includes `releasekey.pk8`,
